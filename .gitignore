@@ -1,0 +1,10 @@
+.vscode/
+.idea/
+#OS
+.DS_Store
+Thumbs.db
+
+#secrets
+*.pem
+*.key
+*.env
